@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset=utf-8>
+<title>Lunaris Demo</title>
+<style>
+body{margin:0;font:18px system-ui;background:#0b1020;color:#e8f0ff;display:flex;align-items:center;justify-content:center;height:100vh;flex-direction:column;gap:1rem}
+button{background:#7dd3fc;color:#0b1020;border:0;padding:12px 24px;border-radius:8px;font-size:1rem;cursor:pointer}
+#count{font-size:3rem;font-weight:700}
+</style>
+<h1>Lunaris Demo Cartridge</h1>
+<div id="count">0</div>
+<button onclick="document.getElementById('count').textContent=++window.n||(window.n=1)">Increment</button>
+<p style="opacity:.6">Built-in web runtime · interchangeable with C.LINK</p>

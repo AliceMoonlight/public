@@ -1,0 +1,16 @@
+{
+  "schema": "PANELS_PLUGIN_MANIFEST_V2",
+  "id": "lunaris-demo",
+  "name": "Lunaris Demo",
+  "version": "1.0.0",
+  "description": "Minimal built-in web cartridge for the Aether Bay terminal",
+  "runtime": "web",
+  "entry": "web/index.html",
+  "enabled": true,
+  "autoStart": false,
+  "bootCritical": false,
+  "capabilities": [],
+  "files": {
+    "web/index.html": "ff3386c29a2b4608bd84ff628a4876561b69390328ba91c3e6f9dcd4f342dd22"
+  }
+}
