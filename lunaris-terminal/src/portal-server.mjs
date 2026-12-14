@@ -27,7 +27,7 @@ const def = {
   cloudflareWorkerUrl: '',
   systemPrompt: 'You are the Lunaris Companion inside the Aether Bay terminal by Lunaris Systems.'
 };
-const loadCfg = () => { try { return { ...def, ...JSON.parse(fs.readFileSync(cfgP, 'utf8')); } } catch { return { ...def }; } };
+const loadCfg = () => { try { return { ...def, ...JSON.parse(fs.readFileSync(cfgP, 'utf8')) }; } catch { return { ...def }; } };
 const saveCfg = (c) => fs.writeFileSync(cfgP, JSON.stringify(c, null, 2) + '\n', { mode: 0o600 });
 
 const J = (r, c, o) => { const b = Buffer.from(JSON.stringify(o)); r.writeHead(c, { 'Content-Type': 'application/json', 'Content-Length': b.length }); r.end(b); };
